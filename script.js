@@ -29,14 +29,14 @@ function validated(datas) {
   datasKeys.forEach((key) => {
     const element =
       document.querySelector(`.text-field:has(input[name="${key}"]`) ||
-      document.querySelector(`.checkbox:has(input[name="${key}"]`) ||
+      document.querySelector(`.checkbox-container:has(input[name="${key}"]`) ||
       document.querySelector(`.text-field:has(textarea[name="${key}"]`);
     debug(element);
     element.classList.toggle("error", !datas[key].trim());
   });
 
   const isEmailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-  document.getElementById("email").classList.toggle("error", !isEmailValid);
+  document.querySelector(`.text-field:has(input[name="email"]`).classList.toggle("error", !isEmailValid);
 
   if (
     !(

@@ -39,6 +39,9 @@
   html {
     interpolate-size: allow-keywords;
   }
+  .toast { 
+    transition: none;
+  }
 }
 
 html {
@@ -108,6 +111,10 @@ h6 {
   font-family: "Karla";
   src: url("./assets/fonts/Karla-VariableFont_wght.ttf");
   font-display: swap;
+}
+
+.wrapper {
+  padding-block: var(--spacing-500);
 }
 
 .button {
@@ -210,10 +217,15 @@ h6 {
 .text-field.error .text-field-input {
   border: 1px solid var(--error);
 }
-.text-field.error .text-field-error , .checkbox.error .text-field-error {
+.text-field.error .text-field-error,
+.checkbox-container.error .text-field-error {
   display: block;
   color: var(--error);
   font: var(--text-4);
+}
+.checkbox-container.error{
+  display: grid;
+  gap: var(--spacing-100);
 }
 .text-field-error {
   display: none;
@@ -232,7 +244,7 @@ textarea.text-field-input {
 .toast {
   display: grid;
   opacity: 0;
-  transition: all 0.5s ease;
+  transition: opacity 0.5s ease;
   background-color: var(--grey-900);
   padding: var(--spacing-300);
   gap: var(--spacing-100);
@@ -240,9 +252,9 @@ textarea.text-field-input {
   border-radius: 12px;
   width: fit-content;
   position: fixed;
-  inset-inline: 0;
+  inset-inline: var(--spacing-300);
   inset-block-start: var(--spacing-300);
-  margin-inline: var(--spacing-300);
+  /* margin-inline: var(--spacing-300); */
 }
 .toast-title {
   font: var(--text-2);
@@ -291,5 +303,23 @@ textarea.text-field-input {
   }
   .radio-options {
     grid-template-columns: 1fr 1fr;
+  }
+  .wrapper {
+    padding-block: var(--spacing-1600);
+  }
+  .card-form {
+    grid-template-columns: 1fr 1fr;
+  }
+  .email {
+    grid-column: 1 / span 2;
+  }
+  .message {
+    grid-column: 1 / span 2;
+  }
+  .query-type {
+    grid-column: 1 / span 2;
+  }
+  .checkbox-container {
+    grid-column: 1 / span 2;
   }
 }

@@ -31,7 +31,7 @@
       <main class="card">
         <h1 class="card-title">Contact Us</h1>
         <form action="#" class="card-form" id="form">
-          <div class="text-field" data-required="true" id="first-name">
+          <div class="text-field first-name" data-required="true">
             <label for="first-name" class="text-field-label">First Name</label>
             <input
               type="text"
@@ -45,7 +45,7 @@
               This field is required
             </p>
           </div>
-          <div class="text-field" data-required="true" id="last-name">
+          <div class="text-field last-name" data-required="true">
             <label for="last-name" class="text-field-label">Last Name</label>
             <input
               type="text"
@@ -59,7 +59,7 @@
               This field is required
             </p>
           </div>
-          <div class="text-field" data-required="true" id="email">
+          <div class="text-field email" data-required="true">
             <label for="email" class="text-field-label">Email</label>
             <input
               type="text"
@@ -70,10 +70,10 @@
               id="email"
             />
             <p class="text-field-error" id="email-error">
-              This field is required
+              Please enter a valid email address
             </p>
           </div>
-          <fieldset class="text-field" data-required="true" id="query-type">
+          <fieldset class="text-field query-type" data-required="true" id="query-type">
             <legend for="query-type" class="text-field-label">
               Query Type
             </legend>
@@ -93,24 +93,23 @@
                   name="queryType"
                   aria-describedby="query-type-error"
                   class="radio-icon"
-                  value="General Enquiry"
+                  value="Support Request"
                 />
                 Support Request
               </label>
             </div>
 
             <p class="text-field-error" id="query-type-error">
-              This field is required
+              Please select a query type
             </p>
           </fieldset>
 
-          <div class="text-field" data-required="true" id="message">
+          <div class="text-field message" data-required="true">
             <label for="message" class="text-field-label">Message</label>
             <textarea
               type="text"
               name="message"
               aria-describedby="message-error"
-              autocomplete=""
               class="text-field-input"
               id="message"
             ></textarea>
@@ -118,19 +117,20 @@
               This field is required
             </p>
           </div>
-          <div class="checkbox" id="agreement">
-            <input
-              type="checkbox"
-              name="agreement"
-              class="checkbox-icon"
-              id="agreement"
-              aria-describedby="agreement-error"
-            />
-            <label for="agreement" class="text-field-label"
-              >I consent to being contacted by the team *</label
-            >
+          <div class="checkbox-container" id="agreement">
+            <div class="checkbox">
+              <input
+                type="checkbox"
+                name="agreement"
+                class="checkbox-icon"
+                aria-describedby="agreement-error"
+              />
+              <label for="agreement" class="text-field-label"
+                >I consent to being contacted by the team *</label
+              >
+            </div>
             <p class="text-field-error" id="agreement-error">
-              This field is required
+              To submit this form, please consent to being contacted
             </p>
           </div>
           <button type="submit" class="button">Submit</button>
