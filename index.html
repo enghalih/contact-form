@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Contact form</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="toast" id="toast">
+        <h2 class="toast-title">
+          <img src="assets/images/icon-success-check.svg" alt="" />Message Sent!
+        </h2>
+        <p class="toast-text">
+          Thanks for completing the form. We’ll be in touch soon!
+        </p>
+      </div>
+      <main class="card">
+        <h1 class="card-title">Contact Us</h1>
+        <form action="#" class="card-form" id="form">
+          <div class="text-field" data-required="true" id="first-name">
+            <label for="first-name" class="text-field-label">First Name</label>
+            <input
+              type="text"
+              name="firstName"
+              aria-describedby="first-name-error"
+              autocomplete="name"
+              class="text-field-input"
+              id="first-name"
+            />
+            <p class="text-field-error" id="first-name-error">
+              This field is required
+            </p>
+          </div>
+          <div class="text-field" data-required="true" id="last-name">
+            <label for="last-name" class="text-field-label">Last Name</label>
+            <input
+              type="text"
+              name="lastName"
+              aria-describedby="last-name-error"
+              autocomplete="name"
+              class="text-field-input"
+              id="last-name"
+            />
+            <p class="text-field-error" id="last-name-error">
+              This field is required
+            </p>
+          </div>
+          <div class="text-field" data-required="true" id="email">
+            <label for="email" class="text-field-label">Email</label>
+            <input
+              type="text"
+              name="email"
+              aria-describedby="email-error"
+              autocomplete="email"
+              class="text-field-input"
+              id="email"
+            />
+            <p class="text-field-error" id="email-error">
+              This field is required
+            </p>
+          </div>
+          <fieldset class="text-field" data-required="true" id="query-type">
+            <legend for="query-type" class="text-field-label">
+              Query Type
+            </legend>
+            <div class="radio-options">
+              <label class="radio-selection">
+                <input
+                  type="radio"
+                  name="queryType"
+                  class="radio-icon"
+                  value="General Enquiry"
+                />
+                General Enquiry
+              </label>
+              <label class="radio-selection">
+                <input
+                  type="radio"
+                  name="queryType"
+                  aria-describedby="query-type-error"
+                  class="radio-icon"
+                  value="General Enquiry"
+                />
+                Support Request
+              </label>
+            </div>
+
+            <p class="text-field-error" id="query-type-error">
+              This field is required
+            </p>
+          </fieldset>
+
+          <div class="text-field" data-required="true" id="message">
+            <label for="message" class="text-field-label">Message</label>
+            <textarea
+              type="text"
+              name="message"
+              aria-describedby="message-error"
+              autocomplete=""
+              class="text-field-input"
+              id="message"
+            ></textarea>
+            <p class="text-field-error" id="message-error">
+              This field is required
+            </p>
+          </div>
+          <div class="checkbox" id="agreement">
+            <input
+              type="checkbox"
+              name="agreement"
+              class="checkbox-icon"
+              id="agreement"
+              aria-describedby="agreement-error"
+            />
+            <label for="agreement" class="text-field-label"
+              >I consent to being contacted by the team *</label
+            >
+            <p class="text-field-error" id="agreement-error">
+              This field is required
+            </p>
+          </div>
+          <button type="submit" class="button">Submit</button>
+        </form>
+      </main>
+    </div>
+  </body>
+</html>
